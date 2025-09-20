@@ -1,0 +1,1 @@
+../build-Debug/Pattern4/main.c.o

@@ -1,0 +1,85 @@
+[{
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\countVowel\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\countVowel",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\countVowel\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\countVowel\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\CallByRefrence\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\CallByRefrence",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\CallByRefrence\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\CallByRefrence\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Fibonnaci\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Fibonnaci",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Fibonnaci\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Fibonnaci\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern4\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern4",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern4\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern4\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Grade\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Grade",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Grade\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Grade\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Factorial\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Factorial",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Factorial\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Factorial\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern3\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern3",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern3\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern3\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Calculator\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Calculator",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Calculator\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Calculator\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BubbleSort\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BubbleSort",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BubbleSort\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BubbleSort\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\MultiplicationOfDigitUsingRecursion\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\MultiplicationOfDigitUsingRecursion",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\MultiplicationOfDigitUsingRecursion\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\MultiplicationOfDigitUsingRecursion\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Swap\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Swap",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Swap\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Swap\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\characterVowelOrConsonant\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\characterVowelOrConsonant",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\characterVowelOrConsonant\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\characterVowelOrConsonant\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern2\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern2",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern2\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern2\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BinarySearch\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BinarySearch",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BinarySearch\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\BinarySearch\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Reverse\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Reverse",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Reverse\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Reverse\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\student\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\student",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\student\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\student\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\PYQ\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\PYQ",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\PYQ\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\PYQ\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GCD\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GCD",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GCD\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GCD\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern1\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern1",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern1\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\Pattern1\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GreatestInArray\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GreatestInArray",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GreatestInArray\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\GreatestInArray\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }, {
+  "file": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\SelectionSort\\main.c",
+  "directory": "C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\SelectionSort",
+  "command": "C:/cygwin64/bin/gcc.exe -c \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\SelectionSort\\main.c\" -o \"C:\\Users\\shaswat shukla\\OneDrive\\Desktop\\cProgramming\\PYQ\\SelectionSort\\main.c\".o  -I. -I.  -O0  -gdwarf-2  -std=c99  -Wall"
+ }]

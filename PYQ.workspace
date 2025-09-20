@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeLite_Workspace Name="PYQ" Database="" Version="10000">
+  <Project Name="matrixMultiplication" Path="PYQ/PYQ.project" Active="No"/>
+  <Project Name="SelectionSort" Path="SelectionSort/SelectionSort.project" Active="Yes"/>
+  <Project Name="BubbleSort" Path="BubbleSort/BubbleSort.project" Active="No"/>
+  <Project Name="characterVowelOrConsonant" Path="characterVowelOrConsonant/characterVowelOrConsonant.project" Active="No"/>
+  <Project Name="Pattern1" Path="Pattern1/Pattern1.project" Active="No"/>
+  <Project Name="student" Path="student/student.project" Active="No"/>
+  <Project Name="BinarySearch" Path="BinarySearch/BinarySearch.project" Active="No"/>
+  <Project Name="MultiplicationOfDigitUsingRecursion" Path="MultiplicationOfDigitUsingRecursion/MultiplicationOfDigitUsingRecursion.project" Active="No"/>
+  <Project Name="Pattern2" Path="Pattern2/Pattern2.project" Active="No"/>
+  <Project Name="Calculator" Path="Calculator/Calculator.project" Active="No"/>
+  <Project Name="GreatestInArray" Path="GreatestInArray/GreatestInArray.project" Active="No"/>
+  <Project Name="Pattern3" Path="Pattern3/Pattern3.project" Active="No"/>
+  <Project Name="GCD" Path="GCD/GCD.project" Active="No"/>
+  <Project Name="Factorial" Path="Factorial/Factorial.project" Active="No"/>
+  <Project Name="Reverse" Path="Reverse/Reverse.project" Active="No"/>
+  <Project Name="Grade" Path="Grade/Grade.project" Active="No"/>
+  <Project Name="Pattern4" Path="Pattern4/Pattern4.project" Active="No"/>
+  <Project Name="Fibonnaci" Path="Fibonnaci/Fibonnaci.project" Active="No"/>
+  <Project Name="Swap" Path="Swap/Swap.project" Active="No"/>
+  <Project Name="CallByRefrence" Path="CallByRefrence/CallByRefrence.project" Active="No"/>
+  <Project Name="countVowel" Path="countVowel/countVowel.project" Active="No"/>
+  <BuildMatrix>
+    <WorkspaceConfiguration Name="Debug">
+      <Environment/>
+      <Project Name="matrixMultiplication" ConfigName="Debug"/>
+      <Project Name="SelectionSort" ConfigName="Debug"/>
+      <Project Name="BubbleSort" ConfigName="Debug"/>
+      <Project Name="characterVowelOrConsonant" ConfigName="Debug"/>
+      <Project Name="Pattern1" ConfigName="Debug"/>
+      <Project Name="student" ConfigName="Debug"/>
+      <Project Name="BinarySearch" ConfigName="Debug"/>
+      <Project Name="MultiplicationOfDigitUsingRecursion" ConfigName="Debug"/>
+      <Project Name="Pattern2" ConfigName="Debug"/>
+      <Project Name="Calculator" ConfigName="Debug"/>
+      <Project Name="GreatestInArray" ConfigName="Debug"/>
+      <Project Name="Pattern3" ConfigName="Debug"/>
+      <Project Name="GCD" ConfigName="Debug"/>
+      <Project Name="Factorial" ConfigName="Debug"/>
+      <Project Name="Reverse" ConfigName="Debug"/>
+      <Project Name="Grade" ConfigName="Debug"/>
+      <Project Name="Pattern4" ConfigName="Debug"/>
+      <Project Name="Fibonnaci" ConfigName="Debug"/>
+      <Project Name="Swap" ConfigName="Debug"/>
+      <Project Name="CallByRefrence" ConfigName="Debug"/>
+      <Project Name="countVowel" ConfigName="Debug"/>
+    </WorkspaceConfiguration>
+    <WorkspaceConfiguration Name="Release">
+      <Environment/>
+      <Project Name="matrixMultiplication" ConfigName="Release"/>
+      <Project Name="SelectionSort" ConfigName="Release"/>
+      <Project Name="BubbleSort" ConfigName="Release"/>
+      <Project Name="characterVowelOrConsonant" ConfigName="Release"/>
+      <Project Name="Pattern1" ConfigName="Release"/>
+      <Project Name="student" ConfigName="Release"/>
+      <Project Name="BinarySearch" ConfigName="Release"/>
+      <Project Name="MultiplicationOfDigitUsingRecursion" ConfigName="Release"/>
+      <Project Name="Pattern2" ConfigName="Release"/>
+      <Project Name="Calculator" ConfigName="Release"/>
+      <Project Name="GreatestInArray" ConfigName="Release"/>
+      <Project Name="Pattern3" ConfigName="Release"/>
+      <Project Name="GCD" ConfigName="Release"/>
+      <Project Name="Factorial" ConfigName="Release"/>
+      <Project Name="Reverse" ConfigName="Release"/>
+      <Project Name="Grade" ConfigName="Release"/>
+      <Project Name="Pattern4" ConfigName="Release"/>
+      <Project Name="Fibonnaci" ConfigName="Release"/>
+      <Project Name="Swap" ConfigName="Release"/>
+      <Project Name="CallByRefrence" ConfigName="Release"/>
+      <Project Name="countVowel" ConfigName="Release"/>
+    </WorkspaceConfiguration>
+  </BuildMatrix>
+</CodeLite_Workspace>
