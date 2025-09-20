@@ -17,7 +17,7 @@ int main()
 }
 int Max(int *a,int l)
 {
-    int max=a[0];
+    
     for(int i=1;i<l;i++)
     {
         if(max<a[i])
